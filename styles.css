@@ -1,0 +1,59 @@
+html, body {
+    margin: 0;
+    height: 100%;
+}
+body {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: url(img/91657.jpg);
+     
+}
+.center-button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 90px 120px;
+    font-size: 3.22rem;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.center-button:hover {
+    opacity: 0.9;
+}
+.minecraft-button {
+    margin-top: 20px;
+    padding: 30px 60px;
+    font-size: 3.00rem;
+    min-width: 240px;
+    background: url('img/minecraft.webp') center center / cover no-repeat;
+    color: transparent;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.top-left-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    margin: 0;
+}
+h1 {
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    color:rgb(0, 255, 0);
+    font-size: 3rem;
+    background-image: url('img/cat.png.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    border: 1px solid rgb(0, 255, 0);
+    padding: 30px 50px;
+}
+
